@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--vs-cs-dec-74--trisandhyanagam.aem.page/
+- Live: https://main--vs-cs-dec-74--trisandhyanagam.aem.live/
 
 ## Documentation
 
